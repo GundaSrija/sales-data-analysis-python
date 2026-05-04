@@ -4,7 +4,7 @@
 
 
 
-`Follow link to have a glance at the complete project` [Read More]()
+`Follow link to have a glance at the complete project` [Read More](https://github.com/GundaSrija/sales-data-analysis-python/blob/main/README.md)
 
 ![Logo](https://miro.medium.com/max/640/1*wOIhCFyLFYpUVSHY4MqnMA.gif)
 
