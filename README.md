@@ -88,7 +88,7 @@ For support, email *njimonda.co@gmail.com*.
 
 ### Author
 
-- [@njimonda](https://github.com/njimonda)
+- [@njimonda](https://github.com/GundaSrija)
 
 
 ### Badges
