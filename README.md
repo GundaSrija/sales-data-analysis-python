@@ -4,7 +4,7 @@
 
 
 
-`Follow link to have a glance at the complete project` [Read More](https://njmondoa.github.io/superstoreDemo/)
+`Follow link to have a glance at the complete project` [Read More]()
 
 ![Logo](https://miro.medium.com/max/640/1*wOIhCFyLFYpUVSHY4MqnMA.gif)
 
