@@ -73,9 +73,7 @@ In pursue of knowledge and understanding of which products, regions, categories 
 
 
 
-### Project Link
 
-`Dont forget to have a glance at the Complete Project` [Read More](https://medium.com/@njimonda.co/store-sales-analysis-and-forecasting-209dc0372da)
 ### Running the project
 
 To run the (.ipynb) project use Notebook or Google Colab, 
@@ -83,12 +81,12 @@ while Power BI for the (.PBIX) file.
 
 ### Support
 
-For support, email *njimonda.co@gmail.com*.
+For support, email *gsrija005@gmail.com*.
 
 
 ### Author
 
-- [@njimonda](https://github.com/GundaSrija)
+- [@GundaSrija](https://github.com/GundaSrija)
 
 
 ### Badges
